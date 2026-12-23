@@ -18,7 +18,7 @@
     instagram: "https://www.instagram.com/officialgodswillemmanuel"
   };
 
-  /* Projects. Anything WITH a url opens on click; everything else shows "Not hosted yet". */
+  /* Only projects added here are displayed. Entries with a url open on click. */
   const projects = [
     {
       title: "Blog Site",
@@ -35,13 +35,7 @@
       tags: ["HTML", "CSS", "JavaScript"],
       url: "https://obibest.netlify.app/",
       image: "https://image.thum.io/get/width/1200/https://obibest.netlify.app/"
-    },
-    { title: "Modern Business Website", category: "websites", description: "A responsive business website with a clean technology-focused interface.", tags: ["HTML", "CSS", "JavaScript"] },
-    { title: "Dashboard Interface", category: "web-apps", description: "A responsive dashboard concept designed for efficient data and workflow management.", tags: ["JavaScript", "UI", "Responsive"] },
-    { title: "Tech Landing Page", category: "landing", description: "A conversion-focused landing page with a premium visual system.", tags: ["HTML", "CSS", "UI"] },
-    { title: "Creative Portfolio", category: "websites", description: "A modern portfolio experience designed to showcase work and professional services.", tags: ["Frontend", "UI", "CSS"] },
-    { title: "Mobile App UI", category: "ui-design", description: "A polished mobile interface concept with a strong visual hierarchy and clean components.", tags: ["UI Design", "UX", "Prototype"] },
-    { title: "Web Application Concept", category: "web-apps", description: "A responsive application interface focused on usability and fast interaction.", tags: ["JavaScript", "Web App", "UI"] }
+    }
   ];
 
   const $ = (s, r = document) => r.querySelector(s);
