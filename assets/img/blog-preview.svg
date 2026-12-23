@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">Godswill Eze Emmanuel blog preview</title>
+  <desc id="desc">A preview of the Godswill Eze Emmanuel blog homepage with an editorial headline and navigation.</desc>
+  <rect width="1280" height="800" fill="#f4f0e8"/>
+  <rect width="1280" height="44" fill="#ece7dd"/>
+  <text x="48" y="28" fill="#263846" font-family="Arial, sans-serif" font-size="13" letter-spacing="2">JOURNAL / LAGOS, NIGERIA</text>
+  <text x="1010" y="28" fill="#c76850" font-family="Arial, sans-serif" font-size="13">New notes every other Tuesday</text>
+  <line x1="0" y1="44" x2="1280" y2="44" stroke="#d7d1c7"/>
+  <circle cx="76" cy="104" r="30" fill="#193341"/>
+  <text x="67" y="115" fill="#f4f0e8" font-family="Georgia, serif" font-size="30" font-style="italic">g</text>
+  <text x="124" y="111" fill="#193341" font-family="Arial, sans-serif" font-size="24" font-weight="700">Godswill Eze Emmanuel</text>
+  <circle cx="1158" cy="104" r="28" fill="none" stroke="#d7d1c7" stroke-width="2"/>
+  <text x="1148" y="113" fill="#193341" font-family="Arial, sans-serif" font-size="22">sun</text>
+  <circle cx="1224" cy="104" r="28" fill="none" stroke="#d7d1c7" stroke-width="2"/>
+  <path d="M1211 96h26M1211 104h26M1211 112h26" stroke="#193341" stroke-width="2"/>
+  <line x1="0" y1="148" x2="1280" y2="148" stroke="#d7d1c7"/>
+  <text x="48" y="238" fill="#263846" font-family="Arial, sans-serif" font-size="14" letter-spacing="3">FRONTEND DEVELOPER  +  BACKEND DEVELOPER</text>
+  <text x="48" y="340" fill="#193341" font-family="Georgia, serif" font-size="77" font-weight="700">Building from the</text>
+  <text x="48" y="418" fill="#d86e55" font-family="Georgia, serif" font-size="77" font-style="italic" font-weight="700">interface inward.</text>
+  <text x="48" y="488" fill="#65737a" font-family="Arial, sans-serif" font-size="22">I am Godswill Eze Emmanuel, a frontend developer</text>
+  <text x="48" y="520" fill="#65737a" font-family="Arial, sans-serif" font-size="22">documenting my roadmap into backend engineering</text>
+  <text x="48" y="552" fill="#65737a" font-family="Arial, sans-serif" font-size="22">through practical notes on JavaScript, React, Node.js,</text>
+  <text x="48" y="584" fill="#65737a" font-family="Arial, sans-serif" font-size="22">APIs, databases and the work between the layers.</text>
+  <g fill="none" stroke="#c9c1b5" stroke-width="1">
+    <rect x="48" y="624" width="132" height="34"/><rect x="190" y="624" width="92" height="34"/><rect x="292" y="624" width="108" height="34"/><rect x="410" y="624" width="112" height="34"/>
+  </g>
+  <g fill="#52616a" font-family="monospace" font-size="14"><text x="62" y="646">JavaScript</text><text x="213" y="646">React</text><text x="306" y="646">Node.js</text><text x="425" y="646">REST APIs</text></g>
+  <rect x="48" y="700" width="190" height="54" rx="2" fill="#df7057"/>
+  <text x="77" y="734" fill="#fffaf2" font-family="Arial, sans-serif" font-size="17" font-weight="700">Read the latest</text>
+  <text x="274" y="734" fill="#193341" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-decoration="underline">See my roadmap</text>
+</svg>
